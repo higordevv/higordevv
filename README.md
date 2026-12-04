@@ -1,122 +1,40 @@
-<h1 align="center">Higor Santos </h1>
+# Higor Santos
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=0A66C2&center=true&vCenter=true&width=600&lines=Fullstack+Developer;SaaS+Builder;AI+Integrations;Building+scalable+products" />
-</p>
+![Fullstack Developer](https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=0A66C2&center=true&vCenter=true&width=600&lines=Fullstack+Developer;SaaS+Developer;AI+Integrations)
 
-<h3 align="center">Fullstack Developer • SaaS Builder • AI Integrations</h3>
+**Fullstack Developer | SaaS | Integrações com IA**
 
-<p align="center">
-  Transformando ideias em produtos digitais escaláveis 🚀
-</p>
+Desenvolvedor Fullstack com cerca de 5 anos de experiência prática na criação de aplicações web, SaaS e soluções digitais. Atuo do planejamento à implementação, com foco em qualidade, desempenho e resolução de problemas reais.
 
----
+**Aberto a oportunidades profissionais, projetos freelance e parcerias.**
 
-## 🚀 Sobre mim
+## 🛠️ Tecnologias
 
-Sou desenvolvedor **Fullstack** especializado na construção de **SaaS e MicroSaaS**, com foco em transformar ideias em produtos reais, escaláveis e monetizáveis.
+- **Linguagens:** JavaScript, TypeScript, Python e Java
+- **Frontend:** React e Next.js
+- **Backend:** Node.js, NestJS e Express
+- **Integrações:** APIs REST, OpenAI e Stripe
 
-Minha trajetória começou durante há 5 anos, onde desenvolvi uma base sólida de forma autodidata. Desde então, evoluí para atuar profissionalmente como **freelancer**, criando soluções modernas, integrando **Inteligência Artificial** e construindo sistemas orientados a produto e negócio.
+## 💡 Especialidades
 
-Mais do que código, meu foco está em **resolver problemas reais e gerar valor**.
+- Desenvolvimento Fullstack de aplicações web
+- Arquitetura e desenvolvimento de SaaS e MicroSaaS
+- Autenticação, pagamentos e sistemas multi-tenant
+- Integrações com APIs e Inteligência Artificial
+- Landing pages e interfaces responsivas
+- Automação de processos
 
----
+## 🎓 Formação
 
-## ⚡ Tech Stack
-
-### 🧠 Linguagens
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript" />
-  <img src="https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/Java-black?style=for-the-badge&logo=openjdk" />
-</p>
-
----
-
-### ⚙️ Backend & Infra
-<p>
-  <img src="https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js" />
-  <img src="https://img.shields.io/badge/NestJS-black?style=for-the-badge&logo=nestjs" />
-  <img src="https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express" />
-</p>
-
----
-
-### 🎨 Frontend
-<p>
-  <img src="https://img.shields.io/badge/React-black?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js" />
-</p>
-
----
-
-### 💳 SaaS & Integrações
-<p>
-  <img src="https://img.shields.io/badge/Stripe-black?style=for-the-badge&logo=stripe" />
-  <img src="https://img.shields.io/badge/SaaS-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MicroSaaS-black?style=for-the-badge" />
-</p>
-
----
-
-### 🤖 AI & Automação
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-black?style=for-the-badge&logo=openai" />
-  <img src="https://img.shields.io/badge/AI_Integration-black?style=for-the-badge" />
-</p>
-
----
-
-## 🧠 Especialidades
-
-- Arquitetura de **SaaS (multi-tenant, billing, auth)**
-- Integrações com **APIs de IA**
-- Construção de produtos digitais do zero
-- Sistemas escaláveis e performáticos
-- Landing pages com foco em conversão
-
----
-
-## 🎯 Foco atual
-
-- Construção de **SaaS próprios**
-- Produtos com **IA aplicada a negócios**
-- Automação e escalabilidade
-- Monetização de produtos digitais
-
----
-
-## 📚 Formação
-
-🎓 Ciência da Computação (Cursando)  
-Centro Universitário de Fortaleza - UNIGRANDE (EAD)
-
----
+**Ciência da Computação — em andamento**  
+Centro Universitário de Fortaleza (UNIGRANDE) — EAD
 
 ## 📬 Contato
 
-<p>
-  <a href="https://linkedin.com/in/pedro-higor-b8b546234">
-    <img src="https://img.shields.io/badge/LinkedIn-black?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://instagram.com/_higor.ss">
-    <img src="https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/pedro-higor-b8b546234](https://www.linkedin.com/in/higorsnts/))  
 
 ---
 
-## 📊 GitHub Insights
-
-<p>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=higordevv&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higordevv&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+<p align="center">
+  Desenvolvendo soluções digitais com foco em tecnologia, eficiência e resultados.
 </p>
-
-
----
-
-## 🚀 Building in public
-
-> Criando produtos reais, validando ideias e escalando soluções com tecnologia.
